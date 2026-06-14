@@ -52,3 +52,19 @@
 - There should be no login page, users should be able to add tasks immediately. 
 - The server and the frontend should be active in separate consoles to run.
 - This is only successful if the features are implemented and all tests pass. If a test fails for it's restrospective feature, then the feature is not done. 
+## How to Run
+- Open two separate terminals:
+
+### Terminal 1 — Backend:
+- cd backend
+- npm start
+
+### Terminal 2 — Frontend:
+- cd frontend
+- npm run dev
+
+- Then open http://localhost:5173 in your browser.
+
+### Tests
+- Run tests (from project root — starts both servers automatically):
+- npm run test:e2e
